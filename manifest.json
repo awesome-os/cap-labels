@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.awesome-os.cap-labels",
+  "name": "Awesome-OS Generic Label & Categorical Integrity Capability",
+  "version": "0.0.0-tb7f70b98.88375604.c96c9824.0",
+  "license": "Apache-2.0",
+  "author": "awesome-os",
+  "description": "Generic label schema pinning, strict recoding guards, relabel/swap/rotation forensics, and dual-hash recode manifests for catalog pipelines and forensic post-mortem analysis.",
+  "kinds": [
+    "service",
+    "forensics",
+    "integrity"
+  ],
+  "isolation": "section",
+  "osCaps": [
+    "PROACTOR_NATIVE_IO"
+  ],
+  "provides": [
+    "labels.pinSchema",
+    "labels.guardRecode",
+    "labels.audit",
+    "labels.relabelForensics",
+    "labels.createManifest",
+    "labels.verifyManifest"
+  ],
+  "requires": [],
+  "entryPoints": {
+    "main": "src/index.mts",
+    "capability": "src/capability.mts"
+  },
+  "prebuilt": "prebuilt/manifest",
+  "triplet": {
+    "abi": "b7f70b98",
+    "signature": "88375604",
+    "impl": "c96c9824"
+  }
+}

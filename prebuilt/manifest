@@ -1,0 +1,12 @@
+# Release OCI layers for awesome-os/cap-labels (data-only, SHA-256 pinned)
+# Auto-maintained via SemVer-Triplet Algebra: 0.0.0-tb7f70b98.88375604.c96c9824.0
+abi=b7f70b98
+signature=88375604
+impl=c96c9824
+version=0.0.0-tb7f70b98.88375604.c96c9824.0
+release=https://github.com/awesome-os/cap-labels/releases/download/v0.0.0-tb7f70b98.88375604.c96c9824.0
+source_commit=0000000000000000000000000000000000000000
+win32_x86_64=5d9a644ed647268b6bbbb23d5bfc538b9bd151c48af163181c06a09d84796eac
+linux_x86_64=5d9a644ed647268b6bbbb23d5bfc538b9bd151c48af163181c06a09d84796eac
+linux_aarch64=5d9a644ed647268b6bbbb23d5bfc538b9bd151c48af163181c06a09d84796eac
+darwin_arm64=5d9a644ed647268b6bbbb23d5bfc538b9bd151c48af163181c06a09d84796eac

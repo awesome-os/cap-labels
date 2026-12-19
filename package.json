@@ -1,0 +1,15 @@
+{
+  "name": "@awesome-os/cap-labels",
+  "version": "0.0.0-tb7f70b98.88375604.c96c9824.0",
+  "type": "module",
+  "description": "Awesome-OS Generic Label & Categorical Integrity Capability (schema pinning, strict recode, swap forensics, dual-hash manifests)",
+  "exports": {
+    ".": "./src/index.mts",
+    "./capability": "./src/capability.mts"
+  },
+  "scripts": {
+    "test": "node --test tests/labels.test.mts",
+    "build:prebuilt": "node scripts/build-prebuilt.mts --pack"
+  },
+  "license": "Apache-2.0"
+}

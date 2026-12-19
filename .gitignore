@@ -1,0 +1,5 @@
+dist/
+.awesome-oci/
+.buildchain/
+node_modules/
+*.log
